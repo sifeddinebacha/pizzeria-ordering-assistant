@@ -1,0 +1,857 @@
+[
+  {
+    "mode": "rag",
+    "test_id": 1,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 2,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Votre panier est actuellement vide. Pourriez-vous me dire dans quel pizzeria vous souhaitez commander et la taille des pizzas que vous préférez ? Par exemple, si vous voulez commander des pizzas végétariennes chez Pizza Batna Centre en taille petite, j'aurais besoin de la confirmation de 3 pizzas végétariennes de taille petite.\n\nSi vous avez d'autres suggestions ou des questions, n'hésitez pas à me les poser."
+  },
+  {
+    "mode": "rag",
+    "test_id": 3,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Orientale",
+        "size": "large"
+      },
+      {
+        "name": "Margherita",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 6,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "خطأ: نموذج Ollama غير متاح. تأكد من تشغيل ollama serve أو إضافة مفاتيح API."
+  },
+  {
+    "mode": "rag",
+    "test_id": 6,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Margherita"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 7,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Thon",
+        "size": "medium"
+      },
+      {
+        "name": "Calzone",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 8,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Bonjour!Votre panier est actuellement vide. Pourriez-vous me dire ce que vous aimeriez commander ? Par exemple, la pizza Orientale est proposée en taille petite (700 DA), moyenne (950 DA) et grande (1200 DA) et contient des tomates, de la mozzarella, du merguez et des oignons.\n\nSinon, la Fruit de Mer est disponible en taille moyenne (1050 DA) et grande (1350 DA) et comprend des tomates, de la mozzarella et une variété de fruits de mer.\n\nPourriez-vous me préciser le type de pizza et la taille que vous souhaitez commander ?"
+  },
+  {
+    "mode": "rag",
+    "test_id": 9,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Quatre Fromages",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 10,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Thon"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 11,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Saumon",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 12,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Bonjour,\n\nVotre panier est actuellement vide. Pourriez-vous me dire ce que vous aimeriez commander ? Par exemple, une pizza Orientale en taille petite pour 700 DA ou Thon en taille moyenne pour 900 DA. Vous pouvez choisir parmi les options disponibles et nous pourrons finaliser votre commande.\n\nMerci de me donner les détails sur vos désirs pour que nous puissions passer à la commande.\n\nAvez-vous déjà choisi une pizza ? Si oui, quelles sont vos préférences concernant la taille ?"
+  },
+  {
+    "mode": "rag",
+    "test_id": 13,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Orientale",
+        "size": "medium"
+      },
+      {
+        "name": "Hawaienne",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 16,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Vegetarienne"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 17,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "medium",
+        "quantity": 2
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 19,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Chèvre Miel",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 20,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Votre panier est vide. Pourriez-vous me dire quelles pizzьерes vous souhaitez commander et leurs tailles (petite/S, moyenne/M, grande/L) ? Par exemple, pour la pizza Reine, le prix est de 700 DA pour la taille petite, 950 DA pour la taille moyenne et 1200 DA pour la taille grande. Vous pouvez aussi consulter nos informations sur Pizza Batna Centre pour plus de détails."
+  },
+  {
+    "mode": "rag",
+    "test_id": 21,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Bolognaise",
+        "size": "medium"
+      },
+      {
+        "name": "Fruit de Mer",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 22,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Votre panier est vide. Pourriez-vous me dire ce que vous aimeriez commander ? Par exemple, une Napolitaine chez Pizza Nord, une Quatre Fromages chez Pizza Fesdis ou une Bolognaise chez Pizza Nord ? N'oubliez pas de choisir la taille (petite/S, moyenne/M, grande/L) pour chaque pizza."
+  },
+  {
+    "mode": "rag",
+    "test_id": 22,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Napolitaine"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 24,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Votre panier est actuellement vide. Pourriez-vous me dire quel plat vous souhaitez commander ? Par exemple, la Quatre Fromages (petite : 700 DA, médiane : 950 DA, grande : 1200 DA) ou le Calzone (médian : 1000 DA) ? N'oubliez pas de choisir la taille (petite/S, moyenne/M, grande/L) pour chaque plat."
+  },
+  {
+    "mode": "rag",
+    "test_id": 25,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 26,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Votre panier est vide. Pourriez-vous me dire ce que vous aimeriez commander ? Par exemple, vous pouvez choisir parmi ces pizzas disponibles :\n\n- Vegetarienne chez Pizza Batna Centre : ['Tomato', 'Mozzarella', 'Peppers', 'Olives'] - petite : 650 DA, moyenne : 900 DA, grande : 1150 DA\n- Vegetarienne chez Pizza Fesdis : ['Tomato', 'Mozzarella', 'Peppers', 'Olives'] - petite : 600 DA, moyenne : 850 DA, grande : 1100 DA\n- Vegetarienne chez Pizza Nord : ['Tomato', 'Mozzarella', 'Peppers', 'Olives'] - petite : 700 DA, moyenne : 950 DA, grande : 1200 DA\n- Viande Hachée chez Pizza Fesdis : ['Tomato', 'Mozzarella', 'Ground Beef'] - petite : 700 DA, moyenne : 950 DA, grande : 1200 DA\n- Orientale chez Pizza Fesdis : ['Tomato', 'Mozzarella', 'Merguez', 'Onions'] - petite : 700 DA, moyenne : 950 DA, grande : 120"
+  },
+  {
+    "mode": "rag",
+    "test_id": 26,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Vegetarienne"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "rag",
+    "test_id": 27,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Bonjour! Votre panier est bien vide pour l'instant. Pourriez-vous me dire quel plat vous aimerez commander ?\n\nSi vous souhaitez commander, voici les informations sur nos pizzas :\n\n- Margherita : petite 600 DA, moyenne 850 DA, grande 1100 DA\n- Reine : petite 700 DA, moyenne 950 DA, grande 1200 DA\n- Orientale : petite 750 DA, moyenne 1000 DA, grande 1250 DA\n- Vegetarienne : petite 650 DA, moyenne 900 DA, grande 1150 DA\n- Poulet BBQ : petite 800 DA, moyenne 1050 DA, grande 1300 DA\n- Thon : petite 700 DA, moyenne 950 DA, grande 1200 DA\n- Quatre Fromages : petite 750 DA, moyenne 1000 DA, grande 1250 DA\n- Hawaienne : petite 700 DA, moyenne 950 DA, grande 1200 DA\n- Napolitaine : petite 650 DA, moyenne 900 DA, grande 1150 DA\n- Calzone : moyenne"
+  },
+  {
+    "mode": "rag",
+    "test_id": 30,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Quatre Fromages",
+        "size": "large"
+      },
+      {
+        "name": "Vegetarienne",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 1,
+    "type": "accuracy",
+    "expected_intent": "order",
+    "actual": "خطأ: نموذج Ollama غير متاح. تأكد من تشغيل ollama serve أو إضافة مفاتيح API."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 1,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 3,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Orientale",
+        "size": "large"
+      },
+      {
+        "name": "Margherita",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 4,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Based on the information provided, here is the recap of your order:\n\n1. Pizza Nord - Margherita (medium) - $900\n   - Ingredients: Tomato, Mozzarella, Basil\n   - Allergens: Gluten, Dairy\n\n2. Pizza Nord - Reine (small) - $750\n   - Ingredients: Tomato, Mozzarella, Ham, Mushrooms\n   - Allergens: Gluten, Dairy\n\n3. Pizza Nord - Orientale (large) - $1300\n   - Ingredients: Tomato, Mozzarella, Merguez, Onions\n   - Allergens: Gluten, Dairy\n\n4. Pizza Nord - Vegetarienne (medium) - $950\n   - Ingredients: Tomato, Mozzarella, Peppers, Olives\n   - Allergens: Gluten, Dairy\n\n5. Pizza Nord - Poulet BBQ (small) - $850\n   - Ingredients: BBQ Sauce, Mozzarella, Chicken\n   - Allergens: Gluten, Dairy\n\n6. Pizza Nord - Thon (medium) - $1000\n   - Ingredients: Tomato, Mozzarella, Tuna, Onions\n   - Allergens: Gluten, Dairy, Fish\n\n7. Pizza Nord - Cesar (large) - $1350\n   - Ingredients: Cream, Mozzarella, Chicken, Parmesan\n   - Allergens: Gluten, Dairy"
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 6,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Based on the information provided, it seems you would like a confirmation of your order. Could you please review the following details and confirm?\n\nFor Pizza Sud:\n- Margherita (medium): 900 DA\n  Ingredients: Tomato, Mozzarella, Basil\n- Royale (large): 1300 DA\n  Ingredients: Tomato, Mozzarella, Ham, Merguez, Mushrooms\n\nTotal: 2200 DA\n\nFor Pizza Nord:\n- Cesar (small): 850 DA\n  Ingredients: Cream, Mozzarella, Chicken, Parmesan\n- Saumon (large): 1550 DA\n  Ingredients: Cream, Mozzarella, Smoked Salmon, Dill\n\nTotal: 2400 DA\n\nGrand Total: 4600 DA\n\nWould you like to confirm this order? Please reply with 'oui' or 'validez' to finalize."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 6,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Margherita"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 7,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Thon",
+        "size": "medium"
+      },
+      {
+        "name": "Calzone",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 9,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Quatre Fromages",
+        "size": "medium"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 10,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Based on the information provided, here is the recap of your order:\n\nPizza Nord (North Batna):\n- 1 Margherita (Medium): 900 DA\n- 1 Reine (Large): 1250 DA\n- 1 Fruit de Mer (Large): 1450 DA\n\nTotal: 3600 DA (including delivery charge of 100 DA)\n\nThe total amount including the delivery charge is 3700 DA.\n\nPlease confirm if this is correct by replying with 'oui' or 'validez'."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 10,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Thon"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 11,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Saumon",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 13,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Orientale",
+        "size": "medium"
+      },
+      {
+        "name": "Hawaienne",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 16,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Vegetarienne"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 17,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "medium",
+        "quantity": 2
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 18,
+    "type": "accuracy",
+    "expected_intent": "menu_query",
+    "actual": "Based on the information provided, here is your order recap:\n\n1. Pizza Margherita - Medium, $900\n   - Ingredients: Tomato, Mozzarella, Basil\n   - Allergens: Gluten, Dairy\n\n2. Pizza Cesar - Small, $850\n   - Ingredients: Cream, Mozzarella, Chicken, Parmesan\n   - Allergens: Gluten, Dairy\n\n3. Pizza Saumon - Large, $1550\n   - Ingredients: Cream, Mozzarella, Smoked Salmon, Dill\n   - Allergens: Gluten, Dairy, Fish\n\nTotal: $3300\n\nIs this order correct? Please confirm with 'oui' or 'validez' if you want to finalize the order."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 19,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Chèvre Miel",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 20,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Based on the information provided, it seems you would like to place an order. Could you please confirm the details of your order? Here's a recap based on the menu provided:\n\n1. Pizza Napolitaine (ID: 21) - Large: 1100 DA\n   - Ingredients: Tomato, Mozzarella, Anchovies, Capers\n   - Allergens: Gluten, Dairy, Fish\n   - Size: Large\n\n2. Calzone (ID: 25) - Medium: 900 DA\n   - Ingredients: Tomato, Mozzarella, Ham, Egg\n   - Allergens: Gluten, Dairy, Egg\n   - Size: Medium\n\n3. Thon (ID: 36) - Medium: 1000 DA\n   - Ingredients: Tomato, Mozzarella, Tuna, Onions\n   - Allergens: Gluten, Dairy, Fish\n   - Size: Medium\n\nThe total order amount would be 2900 DA.\n\nWould you like to proceed with this order? Please confirm with 'oui' if you would like to place the order."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 21,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Bolognaise",
+        "size": "medium"
+      },
+      {
+        "name": "Fruit de Mer",
+        "size": "large"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 22,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Napolitaine"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 24,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Based on the information provided, here is the confirmation of your order:\n\n1. Pizza \"Royale\" - Medium, total: 1050 DA\n   Ingredients: Tomato, Mozzarella, Ham, Merguez, Mushrooms\n   Allergens: Gluten, Dairy\n\n2. Pizza \"Saumon\" - Medium, total: 1250 DA\n   Ingredients: Cream, Mozzarella, Smoked Salmon, Dill\n   Allergens: Gluten, Dairy, Fish\n\nWould you like to proceed with this order? Please confirm by saying 'oui' or 'validez'."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 25,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Reine",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 26,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Vegetarienne"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 27,
+    "type": "accuracy",
+    "expected_intent": "faq",
+    "actual": "Sure, let's review your order to make sure everything is correct. Here's a recap based on the details provided:\n\n1. **Margherita**\n   - Size: Large\n   - Ingredients: Tomato, Mozzarella, Basil\n   - Price: $1200\n   - Allergens: Gluten, Dairy\n\n2. **Calzone**\n   - Size: Medium\n   - Ingredients: Tomato, Mozzarella, Ham, Egg\n   - Price: $900\n   - Allergens: Gluten, Dairy, Egg\n\n3. **Napolitaine**\n   - Size: Large\n   - Ingredients: Tomato, Mozzarella, Anchovies, Capers\n   - Price: $1100\n   - Allergens: Gluten, Dairy, Fish\n\nWould you like to confirm this order? Please reply with 'oui' to finalize it."
+  },
+  {
+    "mode": "full_prompt",
+    "test_id": 30,
+    "type": "exact_order",
+    "expected_items": [
+      {
+        "name": "Quatre Fromages",
+        "size": "large"
+      },
+      {
+        "name": "Vegetarienne",
+        "size": "small"
+      }
+    ],
+    "actual_order": {
+      "restaurant_name": "",
+      "items": [],
+      "total_da": 0,
+      "delivery_fee_da": 0,
+      "discount_da": 0,
+      "customer_address": "",
+      "customer_phone": "",
+      "delivery_zone": "",
+      "confirmed": false
+    }
+  }
+]

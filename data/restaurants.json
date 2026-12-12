@@ -1,0 +1,91 @@
+{
+  "pizzerias": [
+    {
+      "name": "Pizza Batna Centre",
+      "location": "Batna City Center",
+      "opening_hours": "11:00 - 23:00",
+      "delivery_zones": ["Batna Centre", "Bouakal"],
+      "delivery_charge": 150,
+      "promotions": "Buy 2 large pizzas, get a free drink",
+      "faq": {
+        "delivery_time": "30-45 minutes",
+        "payment_methods": "Cash on delivery"
+      },
+      "menu": [
+        {"id": 1, "name": "Margherita", "ingredients": ["Tomato", "Mozzarella", "Basil"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 600, "medium": 850, "large": 1100}},
+        {"id": 2, "name": "Reine", "ingredients": ["Tomato", "Mozzarella", "Ham", "Mushrooms"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 3, "name": "Orientale", "ingredients": ["Tomato", "Mozzarella", "Merguez", "Onions"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 4, "name": "Vegetarienne", "ingredients": ["Tomato", "Mozzarella", "Peppers", "Olives"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 650, "medium": 900, "large": 1150}},
+        {"id": 5, "name": "Poulet BBQ", "ingredients": ["BBQ Sauce", "Mozzarella", "Chicken"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 6, "name": "Thon", "ingredients": ["Tomato", "Mozzarella", "Tuna", "Onions"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 7, "name": "Quatre Fromages", "ingredients": ["Tomato", "Mozzarella", "Emmental", "Roquefort", "Parmesan"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 8, "name": "Hawaienne", "ingredients": ["Tomato", "Mozzarella", "Ham", "Pineapple"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 9, "name": "Napolitaine", "ingredients": ["Tomato", "Mozzarella", "Anchovies", "Capers"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 650, "medium": 900, "large": 1150}},
+        {"id": 10, "name": "Calzone", "ingredients": ["Tomato", "Mozzarella", "Ham", "Egg"], "allergens": ["Gluten", "Dairy", "Egg"], "sizes": {"medium": 950}},
+        {"id": 11, "name": "Cesar", "ingredients": ["Cream", "Mozzarella", "Chicken", "Parmesan"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 12, "name": "Chèvre Miel", "ingredients": ["Cream", "Mozzarella", "Goat cheese", "Honey"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 13, "name": "Saumon", "ingredients": ["Cream", "Mozzarella", "Smoked Salmon", "Dill"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"medium": 1200, "large": 1500}},
+        {"id": 14, "name": "Bolognaise", "ingredients": ["Tomato", "Mozzarella", "Bolognese Sauce"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 15, "name": "Fruit de Mer", "ingredients": ["Tomato", "Mozzarella", "Seafood Mix"], "allergens": ["Gluten", "Dairy", "Shellfish"], "sizes": {"medium": 1100, "large": 1400}}
+      ]
+    },
+    {
+      "name": "Pizza Fesdis",
+      "location": "Fesdis",
+      "opening_hours": "12:00 - 00:00",
+      "delivery_zones": ["Fesdis", "Batna City Center"],
+      "delivery_charge": 200,
+      "promotions": "Free dessert on orders over 3000 DA",
+      "faq": {
+        "delivery_time": "40-60 minutes",
+        "payment_methods": "Cash on delivery"
+      },
+      "menu": [
+        {"id": 16, "name": "Margherita", "ingredients": ["Tomato", "Mozzarella", "Basil"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 550, "medium": 800, "large": 1050}},
+        {"id": 17, "name": "Reine", "ingredients": ["Tomato", "Mozzarella", "Ham", "Mushrooms"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 650, "medium": 900, "large": 1150}},
+        {"id": 18, "name": "Orientale", "ingredients": ["Tomato", "Mozzarella", "Merguez", "Onions"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 19, "name": "Vegetarienne", "ingredients": ["Tomato", "Mozzarella", "Peppers", "Olives"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 600, "medium": 850, "large": 1100}},
+        {"id": 20, "name": "Poulet Curry", "ingredients": ["Cream", "Mozzarella", "Chicken", "Curry"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 21, "name": "Thon", "ingredients": ["Tomato", "Mozzarella", "Tuna", "Onions"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 650, "medium": 900, "large": 1150}},
+        {"id": 22, "name": "Quatre Fromages", "ingredients": ["Tomato", "Mozzarella", "Emmental", "Roquefort", "Parmesan"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 23, "name": "Mexicaine", "ingredients": ["Tomato", "Mozzarella", "Spicy Beef", "Peppers"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 24, "name": "Napolitaine", "ingredients": ["Tomato", "Mozzarella", "Anchovies", "Capers"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 600, "medium": 850, "large": 1100}},
+        {"id": 25, "name": "Calzone", "ingredients": ["Tomato", "Mozzarella", "Ham", "Egg"], "allergens": ["Gluten", "Dairy", "Egg"], "sizes": {"medium": 900}},
+        {"id": 26, "name": "Royale", "ingredients": ["Tomato", "Mozzarella", "Ham", "Merguez", "Mushrooms"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 27, "name": "Chèvre Miel", "ingredients": ["Cream", "Mozzarella", "Goat cheese", "Honey"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 28, "name": "Saumon", "ingredients": ["Cream", "Mozzarella", "Smoked Salmon", "Dill"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"medium": 1150, "large": 1450}},
+        {"id": 29, "name": "Viande Hachée", "ingredients": ["Tomato", "Mozzarella", "Ground Beef"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 30, "name": "Fruit de Mer", "ingredients": ["Tomato", "Mozzarella", "Seafood Mix"], "allergens": ["Gluten", "Dairy", "Shellfish"], "sizes": {"medium": 1050, "large": 1350}}
+      ]
+    },
+    {
+      "name": "Pizza Nord",
+      "location": "North Batna",
+      "opening_hours": "10:00 - 22:00",
+      "delivery_zones": ["North Batna", "Kechida"],
+      "delivery_charge": 100,
+      "promotions": "Happy Hour: 20% off on all pizzas from 15:00 to 18:00",
+      "faq": {
+        "delivery_time": "20-30 minutes",
+        "payment_methods": "Cash, CCP Transfer"
+      },
+      "menu": [
+        {"id": 31, "name": "Margherita", "ingredients": ["Tomato", "Mozzarella", "Basil"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 650, "medium": 900, "large": 1150}},
+        {"id": 32, "name": "Reine", "ingredients": ["Tomato", "Mozzarella", "Ham", "Mushrooms"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 33, "name": "Orientale", "ingredients": ["Tomato", "Mozzarella", "Merguez", "Onions"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 34, "name": "Vegetarienne", "ingredients": ["Tomato", "Mozzarella", "Peppers", "Olives"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 35, "name": "Poulet BBQ", "ingredients": ["BBQ Sauce", "Mozzarella", "Chicken"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 850, "medium": 1100, "large": 1350}},
+        {"id": 36, "name": "Thon", "ingredients": ["Tomato", "Mozzarella", "Tuna", "Onions"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 37, "name": "Quatre Fromages", "ingredients": ["Tomato", "Mozzarella", "Emmental", "Roquefort", "Parmesan"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 38, "name": "Hawaienne", "ingredients": ["Tomato", "Mozzarella", "Ham", "Pineapple"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 39, "name": "Napolitaine", "ingredients": ["Tomato", "Mozzarella", "Anchovies", "Capers"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"small": 700, "medium": 950, "large": 1200}},
+        {"id": 40, "name": "Calzone", "ingredients": ["Tomato", "Mozzarella", "Ham", "Egg"], "allergens": ["Gluten", "Dairy", "Egg"], "sizes": {"medium": 1000}},
+        {"id": 41, "name": "Cesar", "ingredients": ["Cream", "Mozzarella", "Chicken", "Parmesan"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 850, "medium": 1100, "large": 1350}},
+        {"id": 42, "name": "Chèvre Miel", "ingredients": ["Cream", "Mozzarella", "Goat cheese", "Honey"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 800, "medium": 1050, "large": 1300}},
+        {"id": 43, "name": "Saumon", "ingredients": ["Cream", "Mozzarella", "Smoked Salmon", "Dill"], "allergens": ["Gluten", "Dairy", "Fish"], "sizes": {"medium": 1250, "large": 1550}},
+        {"id": 44, "name": "Bolognaise", "ingredients": ["Tomato", "Mozzarella", "Bolognese Sauce"], "allergens": ["Gluten", "Dairy"], "sizes": {"small": 750, "medium": 1000, "large": 1250}},
+        {"id": 45, "name": "Fruit de Mer", "ingredients": ["Tomato", "Mozzarella", "Seafood Mix"], "allergens": ["Gluten", "Dairy", "Shellfish"], "sizes": {"medium": 1150, "large": 1450}}
+      ]
+    }
+  ]
+}

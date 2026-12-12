@@ -1,0 +1,7 @@
+pydantic
+gradio
+sentence-transformers
+numpy
+requests
+openai
+groq
