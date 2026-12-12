@@ -1,6 +1,6 @@
 # Pizzeria Ordering Assistant — Batna
 **Université de Batna 2 — Département d'Informatique**  
-**Module:** Generative AI & Large Language Models (Master 1) | **Project 1**  
+**Module:** Generative AI | **Project 1**  
 
 An intelligent, hybrid neuro-symbolic conversational agent designed for ordering pizzas across local pizzerias in Batna (*Pizza Batna Centre*, *Pizza Nord*, *Pizza Fesdis*). The assistant handles code-switched multilingual input (French, Standard Arabic, and Algerian Darja / Arabizi) while guaranteeing 100% pricing accuracy using a deterministic Python backend engine.
 
